@@ -24,8 +24,6 @@
   - Built a configurable formula-to-SQL engine for calculations and case assignment, optimized PostgreSQL queries, and implemented parallel batch processing and background simulations.
 - **Software Engineer Intern | Skooldio Tech Co., Ltd.** · Feb 2026 – May 2026
   - Developed and unit-tested features for a web platform for mentor discovery and appointment scheduling.
-- **Part-time Developer | Indragate Mission Co., Ltd.** · Aug 2025 – Present
-  - Designed, coded, and tested software features based on client specifications.
 - **Full-Stack Developer Intern | Wankaew Innovate Co., Ltd.** · May 2025 – Aug 2025
   - Worked with clients to define requirements and workflows, then built and tested full-stack features using satellite-derived data for soil assessment and interactive maps.
 - **Cyber Security Consulting Intern | ACIS Professional Center Co., Ltd.** · May 2024 – Jul 2024
