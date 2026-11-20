@@ -19,17 +19,17 @@
 
 ## 🧾 Experiences
 
-- *August 2025 - Present* — **Part-time Developer** : ***Indragate Mission Co., Ltd.***
-  - Designing, coding, and testing software features based on client specifications.
-
-- *February 2026 - May 2026* — **Developer Intern** : ***Skooldio Tech***
-  - Designed and implemented software features based on client specifications.
-
-- *May 2025 - August 2025* — **Developer Intern** : ***Indragate Mission Co., Ltd.***
-  - Built a web application integrating geospatial data and AI-based analytics; implemented frontend and backend features to improve usability and performance.
-
-- *May 2024 - July 2024* — **Cyber Security Consult Intern** : ***ACIS Professional Center Co., Ltd.***
-  - Researched system vulnerabilities and provided mitigation strategies to prevent cyber attacks, with emphasis on risks in AI applications.
+- **Contract Software Developer (Project-Based) | Wankaew Innovate Co., Ltd.** · Jan 2026 – Oct 2026
+  - Developed Go microservices and full-stack features for a financial debt collection system managing approximately 100,000 contracts.
+  - Built a configurable formula-to-SQL engine for calculations and case assignment, optimized PostgreSQL queries, and implemented parallel batch processing and background simulations.
+- **Software Engineer Intern | Skooldio Tech Co., Ltd.** · Feb 2026 – May 2026
+  - Developed and unit-tested features for a web platform for mentor discovery and appointment scheduling.
+- **Part-time Developer | Indragate Mission Co., Ltd.** · Aug 2025 – Present
+  - Designed, coded, and tested software features based on client specifications.
+- **Full-Stack Developer Intern | Wankaew Innovate Co., Ltd.** · May 2025 – Aug 2025
+  - Worked with clients to define requirements and workflows, then built and tested full-stack features using satellite-derived data for soil assessment and interactive maps.
+- **Cyber Security Consulting Intern | ACIS Professional Center Co., Ltd.** · May 2024 – Jul 2024
+  - Researched security risks and mitigation techniques in ML and LLM applications.
 
 ---
 
