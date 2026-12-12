@@ -34,7 +34,7 @@
 ## 🌟 Projects
 
 - **กะเต๋ว**
-  - Godot typing game, let's cook noodle.
+  - A browser-based typing game built in Godot. Players type ingredient names to cook and serve noodle orders before customers run out of patience.
   - 🔗 Play: [phakkad.itch.io/fat-fingers-noodle-panic](https://phakkad.itch.io/fat-fingers-noodle-panic)
 
 - **ESG Platform**
